@@ -41,4 +41,6 @@ FILENAME=context.txt
 The twitch bot can respond to user question based on the contents of the txt file. For example, if the user asks the birthday of the streamer, and the txt file contains the information, the bot can answer the question based on the information you have provided in the txt file. This can be especially helpful if you provide the list of games the streamer has played so that when a user asks if the streamer has played the game before, the bot can answer the question correctly. 
 
 
+### 4. More feature soon! 
+
 
